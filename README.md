@@ -60,6 +60,8 @@ A meeting assistant that transforms uploaded audio recordings into transcripts, 
 
 An implementation of a Hierarchical Navigable Small World search engine built to understand how modern vector databases and semantic search systems efficiently retrieve similar information.
 
+🔗 [View Project](https://github.com/saielvaidya/hnsw-vector-search)
+
 ---
 
 ## 📚 Currently
@@ -81,7 +83,9 @@ To develop deep technical expertise in artificial intelligence and use it to bui
 ## 🤝 Let’s Connect
 
 - [LinkedIn](https://www.linkedin.com/in/saiel-vaidya/)
+- [Email](vaid8720@mylaurier.ca)
+
 
 ---
 
-⭐ “The best way to predict the future is to build it.”
+✨ “The best way to predict the future is to build it.”
