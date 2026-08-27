@@ -83,7 +83,7 @@ To develop deep technical expertise in artificial intelligence and use it to bui
 ## 🤝 Let’s Connect
 
 - [LinkedIn](https://www.linkedin.com/in/saiel-vaidya/)
-- [Email](vaid8720@mylaurier.ca)
+- Email: saiel67709@gmail.com
 
 
 ---
