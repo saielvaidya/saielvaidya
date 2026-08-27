@@ -10,7 +10,7 @@ I’m passionate about building intelligent systems and understanding how they w
 - 🚀 Building practical AI products that solve real-world problems
 - 💻 Strengthening my foundations in **Python, data structures, algorithms, and software engineering**
 - 🌱 Interested in the intersection of **AI, entrepreneurship, and product development**
-- 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/your-linkedin)
+- 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/saiel-vaidya/)
 - ⚡ Fun fact: I learn best by turning ideas into working projects
 
 ---
